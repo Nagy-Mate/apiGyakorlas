@@ -1,0 +1,48 @@
+@Vizibicikli_HostAddress = http://localhost:5127
+
+GET {{Vizibicikli_HostAddress}}/api/Szemelyek
+Accept: application/json
+
+###
+GET {{Vizibicikli_HostAddress}}/api/Szemelyek/1
+Accept: application/json
+
+###
+POST {{Vizibicikli_HostAddress}}/api/Szemelyek
+Content-Type: application/json
+Accept: application/json
+{
+  "nev": "György Dávid",
+  "azonosito": "C",
+  "kora": 11,
+  "kperc": 40,
+  "vora": 13,
+  "vperc": 40
+}
+
+###
+PUT {{Vizibicikli_HostAddress}}/api/Szemelyek
+Content-Type: application/json
+Accept: application/json
+{
+  "id": 70,
+  "nev": "Bajo",
+  "azonosito": "A",
+  "kora": 12,
+  "kperc": 42,
+  "vora": 14,
+  "vperc": 41
+}
+
+###
+DELETE {{Vizibicikli_HostAddress}}/api/Szemelyek/1
+Accept: application/json
+
+###
+GET {{Vizibicikli_HostAddress}}/api/Szemelyek/RevenueByBike/A
+Accept: application/json
+
+
+###
+GET {{Vizibicikli_HostAddress}}/api/Szemelyek/LegtobbetMent
+Accept: application/json
